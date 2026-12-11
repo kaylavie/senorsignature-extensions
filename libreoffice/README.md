@@ -305,7 +305,7 @@ tamper-evident document signing.
 
 ## Project Links
 
-- Website: https://senorsignature.vercel.app/
+- Website: https://senorsignature.com/
 - Source: https://github.com/kaylavie/senorsignature-extensions
 - Releases: https://github.com/kaylavie/senorsignature-extensions/releases
 - Issues: https://github.com/kaylavie/senorsignature-extensions/issues
