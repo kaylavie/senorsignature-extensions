@@ -46,7 +46,6 @@ REQUIRED_FILES=(
     "python/signature_handler.py"
     "dialogs/typed-fonts.json"
     "README.md"
-    "PRIVACY.md"
     "THIRD-PARTY-NOTICES.md"
     "icons/signature-small.png"
     "icons/signature-large.png"
@@ -159,7 +158,6 @@ files = [
     root / "Addons.xcu",
     root / "ProtocolHandler.xcu",
     root / "README.md",
-    root / "PRIVACY.md",
     root / "THIRD-PARTY-NOTICES.md",
 ]
 
