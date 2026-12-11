@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+*.oxt
+*.sha256
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Private development documentation
+CHANGELOG.md
+RELEASE.md
+AGENTS.md
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+*.log
+
+# Private signature data
+*.ssig
+*.sslib
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+.DS_Store

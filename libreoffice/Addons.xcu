@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data
+    xmlns:oor="http://openoffice.org/2001/registry"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    oor:name="Addons"
+    oor:package="org.openoffice.Office">
+
+    <node oor:name="AddonUI">
+
+        <!-- Tools > Add-Ons menu -->
+
+        <node oor:name="AddonMenu">
+
+            <node
+                oor:name="com.senorsignature.menu"
+                oor:op="replace">
+
+                <prop oor:name="URL">
+                    <value>com.senorsignature:open</value>
+                </prop>
+
+                <prop oor:name="Title">
+                    <value xml:lang="en-US">Señor Signature</value>
+                </prop>
+
+                <prop oor:name="Target">
+                    <value>_self</value>
+                </prop>
+
+                <prop oor:name="Context">
+                    <value>com.sun.star.text.TextDocument</value>
+                </prop>
+
+            </node>
+
+        </node>
+
+        <!-- Dedicated toolbar -->
+
+        <node oor:name="OfficeToolBar">
+
+            <node
+                oor:name="com.senorsignature.toolbar"
+                oor:op="replace">
+
+                <node
+                    oor:name="OpenSignature"
+                    oor:op="replace">
+
+                    <prop oor:name="URL">
+                        <value>com.senorsignature:open</value>
+                    </prop>
+
+                    <prop oor:name="Title">
+                        <value xml:lang="en-US">Señor Signature</value>
+                    </prop>
+
+                    <prop oor:name="Target">
+                        <value>_self</value>
+                    </prop>
+
+                    <prop oor:name="Context">
+                        <value>com.sun.star.text.TextDocument</value>
+                    </prop>
+
+                </node>
+
+            </node>
+
+        </node>
+
+
+        <!-- Command icons -->
+
+        <node oor:name="Images">
+
+            <node
+                oor:name="com.senorsignature.images"
+                oor:op="replace">
+
+                <prop oor:name="URL">
+                    <value>com.senorsignature:open</value>
+                </prop>
+
+                <node oor:name="UserDefinedImages">
+
+                    <prop oor:name="ImageSmallURL">
+                        <value>vnd.sun.star.extension://com.senorsignature.libreoffice/icons/signature-small.png</value>
+                    </prop>
+
+                    <prop oor:name="ImageBigURL">
+                        <value>vnd.sun.star.extension://com.senorsignature.libreoffice/icons/signature-large.png</value>
+                    </prop>
+
+                </node>
+
+            </node>
+
+        </node>
+
+    
+    <node oor:name="OfficeMenuBarMerging">
+      <node oor:name="com.senorsignature.insertmenu" oor:op="replace">
+        <node oor:name="InsertSignature" oor:op="replace">
+          <prop oor:name="MergePoint">
+            <value>.uno:InsertMenu\.uno:InsertGraphic</value>
+          </prop>
+          <prop oor:name="MergeCommand">
+            <value>AddAfter</value>
+          </prop>
+          <prop oor:name="MergeFallback">
+            <value>AddPath</value>
+          </prop>
+          <prop oor:name="MergeContext">
+            <value>com.sun.star.text.TextDocument</value>
+          </prop>
+          <node oor:name="MenuItems">
+            <node oor:name="SignatureManager" oor:op="replace">
+              <prop oor:name="URL">
+                <value>com.senorsignature:open</value>
+              </prop>
+              <prop oor:name="Title">
+                <value xml:lang="en-US">Señor Signature…</value>
+              </prop>
+              <prop oor:name="Target">
+                <value>_self</value>
+              </prop>
+              <prop oor:name="Context">
+                <value>com.sun.star.text.TextDocument</value>
+              </prop>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+</node>
+
+</oor:component-data>
+
