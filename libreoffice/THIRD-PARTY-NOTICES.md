@@ -78,6 +78,29 @@ normalization and renaming.
 | Sacramento | SS Classic | OFL-1.1 |
 | Yellowtail | SS Retro | Apache-2.0 |
 
+
+## Yellowtail / SS Retro
+
+Copyright (c) 2011 by Brian J. Bonislawsky
+DBA Astigmatic (AOETI). All rights reserved.
+
+Licensed under the Apache License, Version 2.0.
+
+https://www.apache.org/licenses/LICENSE-2.0
+
+Source:
+https://github.com/google/fonts/tree/main/apache/yellowtail
+
+Modified by Señor Signature in 2026:
+- Converted TrueType glyphs into JSON outlines.
+- Subsetted supported characters.
+- Normalized glyph coordinates.
+- Renamed the converted style to SS Retro.
+
+The Apache 2.0 license is included in
+dialogs/font-licenses/licenses/yellowtail-LICENSE.txt.
+
+
 Original copyright and license notices are retained
 in dialogs/font-licenses/licenses/.
 
@@ -87,5 +110,8 @@ original licenses and are not relicensed under MPL-2.0.
 Original font names are retained for attribution only.
 
 Modifications by Señor Signature, 2026.
+
+
+
 
 https://senorsignature.com/
