@@ -67,7 +67,18 @@ https://github.com/kaylavie/senorsignature-extensions/issues
 
 ## Licensing
 
-See the license notices accompanying each integration.
-Third-party components remain subject to their
-respective license terms.
+The Señor Signature extension source code is licensed
+under the Mozilla Public License 2.0 (MPL-2.0).
 
+See [LICENSE](LICENSE) for the full license terms.
+
+Third-party fonts, generated glyph assets and other
+third-party components remain subject to their
+respective licenses.
+
+This license does not apply to the separate Señor
+Signature web application.
+
+## Website
+
+https://senorsignature.com/

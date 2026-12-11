@@ -52,3 +52,40 @@ OpenType.js is not required by the installed extension.
 
 Third-party components remain subject to their
 respective license terms.
+
+
+## Modified Font Assets
+
+The fonts in dialogs/typed-fonts.json are modified
+versions of the original font software.
+
+Modifications include conversion from TrueType to
+JSON glyph outlines, character subsetting, coordinate
+normalization and renaming.
+
+| Original font | Modified style | License |
+|---|---|---|
+| Alex Brush | SS Flourish | OFL-1.1 |
+| Allura | SS Grace | OFL-1.1 |
+| Caveat | SS Casual | OFL-1.1 |
+| Cedarville Cursive | SS Personal | OFL-1.1 |
+| Dancing Script | SS Rhythm | OFL-1.1 |
+| Great Vibes | SS Elegance | OFL-1.1 |
+| Marck Script | SS Flow | OFL-1.1 |
+| Mr Dafoe | SS Express | OFL-1.1 |
+| Parisienne | SS Refined | OFL-1.1 |
+| Pinyon Script | SS Prestige | OFL-1.1 |
+| Sacramento | SS Classic | OFL-1.1 |
+| Yellowtail | SS Retro | Apache-2.0 |
+
+Original copyright and license notices are retained
+in dialogs/font-licenses/licenses/.
+
+The modified font assets remain under their respective
+original licenses and are not relicensed under MPL-2.0.
+
+Original font names are retained for attribution only.
+
+Modifications by Señor Signature, 2026.
+
+https://senorsignature.com/
